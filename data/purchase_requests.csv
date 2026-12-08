@@ -1,0 +1,7 @@
+request_id,requester,supplier,cost_centre,amount,description
+PR-2001,L. Khumalo,OfficeMart,CC100,1250.00,Printer paper and stationery
+PR-2002,T. Maseko,TechSource,CC210,7800.00,Replacement monitors
+PR-2003,N. Dube,TrainingWorks,CC310,3500.00,Excel training
+PR-2004,P. Naidoo,,CC100,450.00,Mouse and keyboard
+PR-2005,R. Molefe,BuildPro,CC410,-200.00,Maintenance materials
+PR-2006,S. Zulu,CloudSuite,CC210,12000.00,Annual software renewal
